@@ -24,3 +24,4 @@ Este repositorio documenta mis laboratorios prácticos de monitoreo, análisis d
 
 ## 📫 Contacto
 * **GitHub:** [carlos09hallo-coder](https://github.com/carlos09hallo-coder)
+**Correo:** carlos09hallo@gmail.com
