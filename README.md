@@ -1,6 +1,6 @@
 # Portafolio de Ciberseguridad — Analista SOC Nivel 1 (Blue Team)
 
-Hola, soy **Carlos David Contreras Jacinto**, TSU en Infraestructura de Redes Digitales e Ingeniero en formación en Redes Inteligentes y Ciberseguridad. 
+Hola, soy **Carlos David Contreras Jacinto**, TSU en Infraestructura de Redes Digitales e Ingeniero en Redes Inteligentes y Ciberseguridad. 
 
 Este repositorio documenta mis laboratorios prácticos de monitoreo, análisis de alertas, triaje de incidentes y defensa de red orientados a operaciones **SOC Nivel 1**.
 
